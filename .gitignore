@@ -1,0 +1,47 @@
+# Environment files - NEVER commit these!
+**/.env
+.env
+*.env
+
+# Flutter specific
+flutter/.dart_tool/
+flutter/.flutter-plugins
+flutter/.flutter-plugins-dependencies
+flutter/.packages
+flutter/build/
+flutter/pubspec.lock
+flutter/windows/
+flutter/web/
+flutter/.idea/
+flutter/*.iml
+flutter/analysis_options.yaml
+flutter/test/
+
+# React Native specific
+react-native/node_modules/
+react-native/.expo/
+react-native/.expo-shared/
+react-native/package-lock.json
+react-native/yarn.lock
+react-native/build/
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS specific
+Thumbs.db
+Desktop.ini
+
+# Build outputs
+**/build/
+**/dist/
+**/out/
+
+# Generated files
+**/pubspec.lock
+**/.flutter-plugins-dependencies
